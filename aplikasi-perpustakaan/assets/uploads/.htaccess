@@ -1,0 +1,4 @@
+# Blokir eksekusi/akses file script di folder upload (keamanan dasar)
+<FilesMatch "\.(php|phtml|php3|php5|phar)$">
+    Require all denied
+</FilesMatch>
