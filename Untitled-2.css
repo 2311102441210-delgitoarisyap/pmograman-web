@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #222222;
+}
+
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+#judul {
+    color: #1d4e89;
+    text-align: center;
+}
+
+.deskripsi {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.informasi {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #eef5fb;
+    border-left: 4px solid #1d4e89;
+}
+
+.tombol {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 16px;
+    color: white;
+    background-color: #1d4e89;
+    text-decoration: none;
+    border-radius: 5px;
+}
