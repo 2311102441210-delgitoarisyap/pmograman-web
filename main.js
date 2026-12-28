@@ -3,62 +3,42 @@
 
 // 1. Number
 let x = 10.5;
-console.log("Nilai x:", x);
-console.log("Tipe data x:", typeof x);
+console.log(x);
+console.log(typeof x);
 
 // 2. String
 let nama = "Delgito";
-console.log("Nama:", nama);
-console.log("Tipe data nama:", typeof nama);
+console.log(nama);
+console.log(typeof nama);
 
 // 3. Boolean
 let mahasiswaAktif = true;
-console.log("Mahasiswa aktif:", mahasiswaAktif);
-console.log("Tipe data:", typeof mahasiswaAktif);
+console.log(mahasiswaAktif);
+console.log(typeof mahasiswaAktif);
 
-// 4. Undefined
-let alamat;
-console.log("Alamat:", alamat);
-console.log("Tipe data alamat:", typeof alamat);
+// MATERI VARIABEL JAVASCRIPT
 
-// 5. Null
-let data = null;
-console.log("Data:", data);
-console.log("Tipe data data:", typeof data);
-
-// 6. Array
-let buah = ["Apel", "Mangga", "Jeruk"];
-console.log("Daftar buah:", buah);
-
-// 7. Object
-let mahasiswa = {
-    nama: "Delgito",
-    nim: "2311102441210",
-    kelas: "B"
-};
-console.log("Data mahasiswa:", mahasiswa);
-
-// 5. PERILAKU VAR DAN LET DALAM BLOK
-
-console.log("=== Perilaku VAR ===");
-
+// 1.PERILAKU VAR
 var mhs1 = "Doni";
+console.log("Var awal:", mhs1);
 
-{
-    var mhs1 = "Dani";
-    console.log("Di dalam blok:", mhs1);
-}
+mhs1 = "Dino";
+console.log("Var setelah diubah:", mhs1);
 
-console.log("Di luar blok:", mhs1);
+// 2. PERILAKU LET
+let mhs2 = "Dina";
+console.log("Let awal:", mhs2);
 
+mhs2 = "Dini";
+console.log("Let setelah diubah:", mhs2);
 
-console.log("=== Perilaku LET ===");
+// 3. CONST
+const mhs3 = "Joni";
+console.log("Const:", mhs3);
 
-let mhs2 = "Joni";
+// 4. PERILAKU VAR
+var mhs1 = "Doni";
+var mhs1 = "Dani";
 
-{
-    let mhs2 = "Dino";
-    console.log("Di dalam blok:", mhs2);
-}
+console.log("Var deklarasi ulang:", mhs1);
 
-console.log("Di luar blok:", mhs2);
